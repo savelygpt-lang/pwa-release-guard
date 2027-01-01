@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "release": "B",
+  "cache": "shell-B",
+  "entry": "/index.html",
+  "worker": "/sw.js",
+  "assets": [
+    {
+      "path": "/index.html",
+      "resourceType": "document",
+      "sha256": "22e8978af9dda0a5348507ac21e5dfa32efac94a7738937381d0830fac237869"
+    },
+    {
+      "path": "/app.js",
+      "resourceType": "script",
+      "sha256": "73780c195ec85ea7f2acfa83de8adcd7edb45dec192034dc93b310d7700d14eb"
+    },
+    {
+      "path": "/style.css",
+      "resourceType": "stylesheet",
+      "sha256": "f6bca7967294def543d2cb13a7876a382d021d25c960d3a5983aec6340425249"
+    },
+    {
+      "path": "/sw.js",
+      "sha256": "aaad803bc6bbf1afdf94c56755318a28006cdf58d6eefb83a15acbf1ebfb0da4"
+    }
+  ]
+}

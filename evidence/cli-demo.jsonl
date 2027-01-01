@@ -1,0 +1,3 @@
+{"scenario":"A on disk, B expected","exit":1,"scope":"build-files","errors":["DIGEST_MISMATCH /index.html","DIGEST_MISMATCH /app.js","DIGEST_MISMATCH /style.css","DIGEST_MISMATCH /sw.js"]}
+{"scenario":"B complete","exit":0,"scope":"build-files","errors":[]}
+{"scenario":"B with A JavaScript","exit":1,"scope":"build-files","errors":["DIGEST_MISMATCH /app.js"]}

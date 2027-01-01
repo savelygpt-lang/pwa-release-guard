@@ -1,0 +1,94 @@
+TAP version 13
+# Subtest: complete immutable local release
+ok 1 - complete immutable local release
+  ---
+  duration_ms: 17.875635
+  type: 'test'
+  ...
+# Subtest: old pinned release and mixed script fail
+ok 2 - old pinned release and mixed script fail
+  ---
+  duration_ms: 8.831225
+  type: 'test'
+  ...
+# Subtest: absence is not success
+ok 3 - absence is not success
+  ---
+  duration_ms: 6.496778
+  type: 'test'
+  ...
+# Subtest: symlink outside release root fails
+ok 4 - symlink outside release root fails
+  ---
+  duration_ms: 7.032056
+  type: 'test'
+  ...
+# Subtest: schema rejects ambiguous paths, wrong digests, duplicate entries and empty cohorts
+ok 5 - schema rejects ambiguous paths, wrong digests, duplicate entries and empty cohorts
+  ---
+  duration_ms: 1.360913
+  type: 'test'
+  ...
+# Subtest: explicit loopback only
+ok 6 - explicit loopback only
+  ---
+  duration_ms: 0.639775
+  type: 'test'
+  ...
+# Subtest: HTTP missing, redirect and 200 fallback do not pass; no redirect followed
+ok 7 - HTTP missing, redirect and 200 fallback do not pass; no redirect followed
+  ---
+  duration_ms: 36.413279
+  type: 'test'
+  ...
+# Subtest: stalled HTTP body bounded; no clean pass
+ok 8 - stalled HTTP body bounded; no clean pass
+  ---
+  duration_ms: 2510.827439
+  type: 'test'
+  ...
+# Subtest: entry point: 0 complete, 1 incomplete, 2 invalid invocation
+ok 9 - entry point: 0 complete, 1 incomplete, 2 invalid invocation
+  ---
+  duration_ms: 418.088372
+  type: 'test'
+  ...
+# Subtest: offline verdict requires all observations; online/missing/pending/superseded fail
+ok 10 - offline verdict requires all observations; online/missing/pending/superseded fail
+  ---
+  duration_ms: 1.721804
+  type: 'test'
+  ...
+# Subtest: actual response evidence absent or incomplete is not a pass
+ok 11 - actual response evidence absent or incomplete is not a pass
+  ---
+  duration_ms: 0.205047
+  type: 'test'
+  ...
+# Subtest: actual script differs even when cache and ordinary fetch probes match
+ok 12 - actual script differs even when cache and ordinary fetch probes match
+  ---
+  duration_ms: 0.151976
+  type: 'test'
+  ...
+# Subtest: inaccurate or unavailable script response metadata never passes
+ok 13 - inaccurate or unavailable script response metadata never passes
+  ---
+  duration_ms: 0.248849
+  type: 'test'
+  ...
+# Subtest: unknown declaration, missing or duplicate resource evidence never passes
+ok 14 - unknown declaration, missing or duplicate resource evidence never passes
+  ---
+  duration_ms: 0.425512
+  type: 'test'
+  ...
+1..14
+# tests 14
+# suites 0
+# pass 14
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 3192.148716
